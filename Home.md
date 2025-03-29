@@ -7,5 +7,5 @@ This Milestone is the initial setup to making a basic Enterprise network. In thi
 
 # Milestone 2
 
-Item 1| tiem 2| 2q3es 3|
+|Item 1| tiem 2| 2q3es 3|
 ------------------------
