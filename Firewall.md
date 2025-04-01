@@ -8,4 +8,4 @@ This page should contain all the documentation on setting up the Firewall
 select 1) Assign Interfaces > Set WAN and LAN > Select 2) Set interface > set Ip addr > subnet /24 > leave IPV6 > No DHCP and HTTP  
 Done!  
 Make sure it looks like this:  
-<img width="463" alt="image" src="https://github.com/user-attachments/assets/3391fdc4-78dc-469f-9e31-587fe656f989" />
+![Screenshot 2025-04-01 115543](https://github.com/user-attachments/assets/8df53360-e350-4355-b067-ea7d17dd61eb)
