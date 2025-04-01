@@ -1,3 +1,4 @@
 This page should contain all the documentation on setting up the Firewall
 
-# fw1
+# Firewall Setup
+- WAN 10.0.17.125
