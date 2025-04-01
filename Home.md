@@ -2,18 +2,18 @@
 |System|IP|Description|
 |------|-------|-------|
 |[dc1](wiki/Domain-Controllers)|172.16.1.12|Windows Server 2019 Core|
-|dc2|172.16.1.13|Windows Server 2019 Core|
-|dfs1||Windows Sever 2016 Core?|
-|dfs2||Windows Sever 2016 Core?|
-|dhcp1||Rocky Linux 8|
-|dhcp2||Rocky Linux 8|
-|docker||Ubuntu|
-|fw|172.16.1.2|pFsense Firewall|
-|mgmt1|172.16.1.14|Windows Server 2019|
-|mgmt2||Ubuntu|
-|util||Rocky Linux 8|
-|w1|172.16.1.100|Windows 10|
-|w2|172.16.1.101|Windows 10|
+|[dc2](wiki/Domain-Controllers)|172.16.1.13|Windows Server 2019 Core|
+|[dfs1](wiki/Distributed-File-Systems)||Windows Sever 2016 Core?|
+|[dfs2](wiki/Distributed-File-Systems)||Windows Sever 2016 Core?|
+|[dhcp1](wiki/DHCP)||Rocky Linux 8|
+|[dhcp2](wiki/DHCP)||Rocky Linux 8|
+|[docker](wiki/Docker)||Ubuntu|
+|[fw](wiki/Firewall)|172.16.1.2|pFsense Firewall|
+|[mgmt1](wiki/Management-Systems)|172.16.1.14|Windows Server 2019|
+|[mgmt2](wiki/Management-Systems)||Ubuntu|
+|[util](wiki/Utility-machine-(the-nuke-box))||Rocky Linux 8|
+|[w1](wiki/User-Machines)|172.16.1.100|Windows 10|
+|[w2](wiki/User-Machines)|172.16.1.101|Windows 10|
 
 # Requirements Verification Traceability Matrix
 |Requirement|Description|Test|
