@@ -1,7 +1,7 @@
 # Systems
 |System|IP|Description|
 |------|-------|-------|
-|dc1|172.16.1.12|Windows Server 2019 Core|
+|[dc1](wiki/Domain-Controllers)|172.16.1.12|Windows Server 2019 Core|
 |dc2|172.16.1.13|Windows Server 2019 Core|
 |dfs1||Windows Sever 2016 Core?|
 |dfs2||Windows Sever 2016 Core?|
