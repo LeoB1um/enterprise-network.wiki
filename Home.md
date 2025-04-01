@@ -33,5 +33,6 @@
 |13|Use Ansible to add a new Linux local user can be an SSH user or one with a password.|test|
 |14|Use Ansible to add a new Windows domain user.|test|   
 ## Network Diagram
-![Enterprise Network Diagram Leo C  Triple LLL](https://github.com/user-attachments/assets/1bb58583-533d-4d60-8526-9ab22cedfd2d)
+![Enterprise Network Diagram Leo C  Triple LLL (1)](https://github.com/user-attachments/assets/a993ecab-c384-434e-8381-aa2e9fa44718)
+
 
