@@ -26,4 +26,5 @@ go to https://fwWANip and use the setup wizard to set DNS.
 * Login is admin,pfsense
 Done!
 
+Once your domain is set up join the domain and set the hostname via this pc, properties, change pc name and domain, and sign in using the domain user which at this point should be administrator.
 
