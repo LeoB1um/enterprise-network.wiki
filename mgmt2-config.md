@@ -8,6 +8,8 @@ The setup page for mgmt2
 - Hostname: mgmt2
 ## network connection
 Edit the /etc/netplan/00-installer-config.yaml file and put the following
+
+```
 network:
   version: 2
   renderer: networkd
@@ -24,3 +26,4 @@ network:
         addresses:
           - 172.16.1.12
           - 172.16.1.13
+```
