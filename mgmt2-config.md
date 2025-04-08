@@ -44,3 +44,10 @@ ssh-copy-id -i ~/.ssh/publickeyname name@ip
 Increase time for ssh
 eval $(ssh-agent)
 ssh-add -t 14400 
+
+## Ansible setup
+mkdir -p ansible/roles
+
+in ansible directory create file inventory.txt and add hostnames for ansible controlled systems
+ 
+test via the command 'ansible all -m ping -i inventory.txt'
