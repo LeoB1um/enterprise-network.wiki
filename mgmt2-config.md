@@ -27,3 +27,20 @@ network:
           - 172.16.1.12
           - 172.16.1.13
 ```
+## Create user with the same name and password on mgmt2 anda nsible controlled systems
+
+add user on ubuntu
+sudo adduser --home /home/username username
+sudo usermod -aG sudo username
+
+
+## passwordless ssh
+On user of same name make private and public key 
+ssh-keygen -t rsa -C “text”
+
+Then transfer the public key to the system you want to ssh into
+ssh-copy-id -i ~/.ssh/publickeyname name@ip
+
+Increase time for shh
+eval $(ssh-agent)
+ssh-add -t 14400 
