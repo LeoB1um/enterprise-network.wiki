@@ -1,4 +1,3 @@
-This page should contain all the documentation on setting up Windows User machines
 # Configurations
 ### Workstation 1
 - Hostname: w1  
