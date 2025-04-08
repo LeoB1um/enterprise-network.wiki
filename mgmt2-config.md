@@ -34,6 +34,17 @@ sudo adduser --home /home/username username
 sudo usermod -aG sudo username
 
 
+
+## Ansible setup
+Install ansible
+```
+sudo apt install ansible sshpass python3-paramiko
+```
+Create new directory in /etc/sudoers.d , make sure the name is the same across all ansible systems. The contents should look like below. 
+```
+username       ALL=(ALL)       NOPASSWD: ALL
+```
+
 ## Passwordless ssh
 On user of same name make private and public key 
 ssh-keygen -t rsa -C “text”
@@ -45,7 +56,7 @@ Increase time for ssh
 eval $(ssh-agent)
 ssh-add -t 14400 
 
-## Ansible setup
+## Testing ansible
 mkdir -p ansible/roles
 
 in ansible directory create file inventory.txt and add hostnames for ansible controlled systems
