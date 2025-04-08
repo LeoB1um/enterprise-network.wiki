@@ -1,4 +1,6 @@
-## mgmt2
+The setup page for mgmt2
+#Configurations
+## mgmt2  
 - Ip: 172.16.1.20/24
 - Gateway: 172.16.1.2
 - DNS: 172.16.1.12
