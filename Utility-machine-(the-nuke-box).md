@@ -25,4 +25,7 @@ sudo usermod -aG wheel name
 
 Make sure the name and password are the same as the user you set up for ansible on mgmt2.
 
-Create new directory in /etc/sudoers.d , make sure the name is the same across all ansible systems
+Create new directory in /etc/sudoers.d , make sure the name is the same across all ansible systems. The contents should look like below. 
+```
+username       ALL=(ALL)       NOPASSWD: ALL
+```
