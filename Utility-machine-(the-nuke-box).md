@@ -15,3 +15,14 @@ yum install realmd oddjob oddjob-mkhomedir sssd adcli samba-common-tools
 
 realm join -v --membership-software=adcli -U username domain name
 the -v checks if domain was connected to, even if you fail to join
+
+## Create user for ansible
+adduser name
+
+passwd name
+
+sudo usermod -aG wheel name
+
+Make sure the name and password are the same as the user you set up for ansible on mgmt2.
+
+Create new directory in /etc/sudoers.d , make sure the name is the same across all ansible systems
