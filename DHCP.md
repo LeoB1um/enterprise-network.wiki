@@ -91,7 +91,8 @@ sudo firewall-cmd --reload
 ```
 next, enable and start dhcp. if there are any issues starting, check your syntax and use journalctl -xe to find errors   
 ```sudo systemctl enable dhcpd
-sudo systemctl start dhcpd ```   
+sudo systemctl start dhcpd
+ ```   
 if all is well, check to make sure the DHCP failover is working with the command: 
 ```
 sudo journalctl -u dhcpd -f
