@@ -27,6 +27,10 @@ network:
           - 172.16.1.12
           - 172.16.1.13
 ```
+Set hostname via
+```
+sudo hostnamectl set-hostname mgmt2
+```
 ## Create user with the same name and password on mgmt2 and ansible controlled systems
 
 add user on ubuntu
