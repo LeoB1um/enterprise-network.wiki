@@ -27,6 +27,10 @@ network:
           - 172.16.1.12
           - 172.16.1.13
 ```
+Reload the netplan via
+```
+netplan apply
+```
 Set hostname via
 ```
 sudo hostnamectl set-hostname mgmt2
