@@ -53,7 +53,6 @@ If you are configuring multiple systems, you will need to create a network share
 ![{C2E72686-E480-4721-820A-D194517A2C04}](https://github.com/user-attachments/assets/e5d0e13f-e948-406b-a272-3d13a22b50bd)
 
 
-
 ## RDP between W1 and W2   
 ### 1. Create GPO   
 * begin by running gpmc.msc    
@@ -63,18 +62,19 @@ If you are configuring multiple systems, you will need to create a network share
 * right click your new gpo, and select edit   
 * next go to ```Computer Configuration > Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections```   
 * right click on "Allow users to connect remotely using Remote Desktop Services"  and set it to enabled  
-![image](https://github.com/user-attachments/assets/6b059bbf-9cba-4e31-8874-af8217393813) 
+![image](https://github.com/user-attachments/assets/6b059bbf-9cba-4e31-8874-af8217393813)  
 ### 3. Configure Firewall rules to allow RD   
 * within the same GPO edited navigate to:   
 ```Computer Configuration > Policies > Windows Settings > Security Settings > Windows Firewall with Advanced Security > Inbound Rules```   
-<img width="277" alt="image" src="https://github.com/user-attachments/assets/08ecb648-0353-457e-a6ec-d9a24b8289b3" />   
-* now create a new rule with the following characteristics in inbound connections  
+<img width="277" alt="image" src="https://github.com/user-attachments/assets/08ecb648-0353-457e-a6ec-d9a24b8289b3" />     
+
+* Now create a new rule with the following characteristics in inbound connections  
    * Rule type Port > TCP > Specific port: 3389
    * allow connection  
    * Profile Domain, Private 
    * Name: RDP Inbound 3389  
 ### 4. Assign RDP Permissions 
-* now that you have the gpo setup, we need to specify who can use it  
+* Now that you have the gpo setup, we need to specify who can use it  
 * Navigate to: 
 ```Computer Configuration > Policies > Windows Settings > Security Settings > Restricted Groups```   
 Add a group named RDP and include w1 and w2 as the desired users    
