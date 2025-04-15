@@ -14,7 +14,7 @@ DNS: 172.16.1.12
 Backup DNS: 172.16.1.13
 Hostname: dfs1
 
-#Setup Process
+# Setup Process   
 To Start, change the administrator password.  
 on each VM, start off by typing sconfig > 2 > and entering their respective hostname.  
 when it prompts you to restart, click yes.    
