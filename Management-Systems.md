@@ -35,7 +35,7 @@ What are Group Policy Objects(GPO)? GPOs are a set of rules that allow admins on
 To start configuring GPOs, open the Group Policy Manager in your management system.  \
 ![{771FEB2B-9F10-4125-9568-A03BBBDFF789}](https://github.com/user-attachments/assets/1b85d275-0e41-45fa-80cb-ec2ec40cb24e)  \
 It is important to note that there are two different types of GPO managers, a local and domain manager. For this we want to be working in the domain manager. (left part of image below)  \
-![{AEDE1CEE-1C58-4DED-A234-485E588E1C1A}](https://github.com/user-attachments/assets/bf7f0188-0bbb-48a9-89e9-213b56f5efb7)  \
+![{AEDE1CEE-1C58-4DED-A234-485E588E1C1A}](https://github.com/user-attachments/assets/bf7f0188-0bbb-48a9-89e9-213b56f5efb7)  
 
 
 
