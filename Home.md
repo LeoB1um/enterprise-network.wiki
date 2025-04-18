@@ -3,8 +3,8 @@
 |------|-------|-------|
 |[dc1](wiki/Domain-Controllers)|172.16.1.12|Windows Server 2019 Core|
 |[dc2](wiki/Domain-Controllers)|172.16.1.13|Windows Server 2019 Core|
-|[dfs1](wiki/Distributed-File-Systems)|172.16.1.21|Windows Sever 2016 Core?|
-|[dfs2](wiki/Distributed-File-Systems)|172.16.1.22|Windows Sever 2016 Core?|
+|[dfs1](wiki/Distributed-File-Systems)|172.16.1.21|Windows Sever 2016 Core|
+|[dfs2](wiki/Distributed-File-Systems)|172.16.1.22|Windows Sever 2016 Core|
 |[dhcp1](wiki/DHCP)|172.16.1.10|Rocky Linux 8|
 |[dhcp2](wiki/DHCP)|172.16.1.11|Rocky Linux 8|
 |[docker](wiki/Docker)|172.16.1.5|Ubuntu|
