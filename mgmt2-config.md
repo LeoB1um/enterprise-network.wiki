@@ -1,4 +1,4 @@
-# Configurations
+# Configuration
 
 
 ### mgmt2  
