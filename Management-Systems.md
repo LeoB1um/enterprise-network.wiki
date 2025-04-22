@@ -6,11 +6,6 @@ This page should contain all the documentation on setting up our management syst
 - DNS: 172.16.1.12,13
 - Hostname: mgmt1
 
-### mgmt2
-- Ip: 172.16.1.20/24
-- Gateway: 172.16.1.2
-- DNS: 172.16.1.12,13
-- Hostname: mgmt2
 
 # Setup
 ### Ip Setup
