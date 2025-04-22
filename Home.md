@@ -9,8 +9,8 @@
 |[dhcp2](wiki/DHCP)|172.16.1.11|Rocky Linux 8|
 |[docker](wiki/Docker)|172.16.1.5|Ubuntu|
 |[fw](wiki/Firewall)|172.16.1.2|pFsense Firewall|
-|[mgmt1](wiki/mgmt1 config)|172.16.1.14|Windows Server 2019|
-|[mgmt2](wiki/mgmt2 config)|172.16.1.20|Ubuntu|
+|[mgmt1](wiki/"mgmt1 config")|172.16.1.14|Windows Server 2019|
+|[mgmt2](wiki/"mgmt2 config")|172.16.1.20|Ubuntu|
 |[util](wiki/Utility-machine-(the-nuke-box))|172.16.1.15|Rocky Linux 8|
 |[w1](wiki/User-Machines)|172.16.1.100|Windows 10|
 |[w2](wiki/User-Machines)|172.16.1.101|Windows 10|
