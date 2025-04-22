@@ -1,4 +1,3 @@
-This page should contain all the documentation on setting up our management systems
 # Configurations
 ### mgmt1
 - Ip: 172.16.1.14/24
