@@ -40,6 +40,7 @@
 ![Network diagram sys265 final(1)](https://github.com/user-attachments/assets/3c98c271-caa9-4d5c-b7d7-83b666799a18)
 
 ### Milestone 3
-![Network diagram sys265 final(1)](https://github.com/user-attachments/assets/a6ebf2e8-2048-4260-acfd-52749183763b)
+![Network diagram sys265 final(2)](https://github.com/user-attachments/assets/3417ef65-f19a-4adb-aaeb-40435277e4a8)
+
 
 
