@@ -1,13 +1,12 @@
-This page should contain all the documentation on setting up Distributed File System
-
-## dfs1   
+# Config
+### dfs1   
 IP/Subnet: 172.16.1.21/24   
 Gateway; 172.16.1.2   
 DNS: 172.16.1.12   
 Backup DNS: 172.16.1.13   
 Hostname: dfs1    
 
-## dfs2
+### dfs2
 IP/Subnet: 172.16.1.22/24   
 Gateway; 172.16.1.2   
 DNS: 172.16.1.12   
@@ -135,17 +134,117 @@ In the GP Manager link a new GPO to the OU(Organizational Unit) you want it to c
 
 Once the GPO is linked, right click and select `Edit`. 
 
+In GPO there are 3 things that need to be set.  \
+The first 2 are in the same location.
+
+In `Computer Configuration -> Policies -> Administrative Templates -> System -> User Profiles`:
+
+1. Find: `Set roaming profile path for all users logging onto this computer` 
+- Set to Enable 
+- Give a roaming path as follows
+  - `\\domain.local\path\to\share\%USERNAME%` \
+Example: `\\lll.local\Systems\Profiles\Users\%USERNAME%`
+
+> Replace `path\to\share` with the path to your share 
+
+![image](https://github.com/user-attachments/assets/c668e712-105e-42c3-9499-c8aafe75fb84)
 
 
-Press Windows + R, type services.msc, press Enter.
-Make sure these are running and set to Automatic:
+2. Find: `Set User Home Folder`
+- Set to Enable
+- Set location to `On the network`
+- Set a path to your share
+  - `\\lll.local\Systems\Homes\%USERNAME%`
+- Set an Unused Drive letter.
+
+![image](https://github.com/user-attachments/assets/fb842433-f99a-417d-9b47-aa95ae2e1b05)
+
+***
+
+The Second location we are going to go to is `User Configuration -> Policies -> Windows Settings -> Folder Redirection`
+
+In here select one or two not too critical folders, like Documents and/or Desktop and select properties. 
+
+What we need to set in properties is as follows:
+
+1. Set Settings: to `Basic - Redirect....`
+2. Select: `Create a folder for each user...`
+3. Set a root path: `\\lll.local\Systems\Folders`
+   - It will auto fill additional information automatically when a user logs in. 
+
+![image](https://github.com/user-attachments/assets/1384f54f-d881-455e-8605-457a3456313c)
+
+Now that this config is done remember to run `gpupdate /force` on your systems. It may need to be done only on one system in domain or on all systems (not sure on this part). Running it multiple times won't hurt, but the larger the GPO the longer it takes. 
+
+![image](https://github.com/user-attachments/assets/20f9ee10-2ddf-4682-815a-4e7aac09c420)
+
+
+
+## Permissions and other Config
+### Network and Computer Sharing 
+While the GPO is now setup properly permissions and other configs still need to be set to make sure that everything runs smoothly.
+
+Firstly, Network and Computer sharing needs to be enabled on **W1**, **W2**, and **MGMT1**. Windows 10 machines tend to be easier so start with MGMT1. 
+
+To configure this on windows you need to navigate to `Control Panel -> Network and Internet -> Network and Sharing Center -> Advanced sharing settings`. Here it is possible to set whether you want network discovery on or off. We need it to be `ON` for our purposes. 
+
+This can sometimes be a stubborn process and not work with you so make sure to check and see if when setting something, it actually stays set. If it doesn't stay in the `ON` position you can try the following:
+
+Press Windows + R, type services.msc, press Enter.  \
+Make sure the following services are running and set to Automatic:
 -    Function Discovery Resource Publication
 -    SSDP Discovery
 -    UPnP Device Host
 -    DNS Client
 
+The same process applies for our Windows 10 boxes.
 
-![image](https://github.com/user-attachments/assets/20f9ee10-2ddf-4682-815a-4e7aac09c420)
+***
+### Windows folder permissions
+
+Open the file share in file explorer, right-click desired folder and check `Properties -> Security`. In here ensure that the correct Groups or Usernames have the correct permissions to access the folder. 
+
+***
+### Local DFS permissions
+
+Here we go:
+
+To start we want to go back to DFS1 & DFS2. On them we will need to run the following commands to add firewall rules which will enable important ports and remote configuration for another important step. 
+
+The list of commands are as follows:
+> Running on DFS1 and 2
+
+```
+# Enables File and Printer sharing, Important for box-box communication, like ICMPv4 (ping)
+Enable-NetFirewallRule -DisplayGroup "File and Printer Sharing"
+
+# Enables the suite of remote access tools that we need to control folder permissions on DFS1 & DFS2
+Enable-NetFirewallRule -DisplayGroup "Windows Remote Management"
+Enable-NetFirewallRule -DisplayGroup "Remote Event Log Management"
+Enable-NetFirewallRule -DisplayGroup "Remote Scheduled Tasks Management"
+Enable-NetFirewallRule -DisplayGroup "Remote Service Management"
+Enable-NetFirewallRule -DisplayGroup "Remote Volume Management"
+```
+<p>
+
+
+
+</p>
+
+THEN, on `MGMT1` search for `Computer Management`.
+
+![image](https://github.com/user-attachments/assets/54008e2d-7a00-4676-924c-c295ec6de899)
+
+
+In computer management, Right click on `Computer Managment (local computer)` and select `Connect to another computer`
+
+![image](https://github.com/user-attachments/assets/e7ee85d5-96ea-48fb-8a9c-63a61487c366)
+
+Select Either DFS1 or 2. You can use the **Browse** button and Domain Names that we setup before to select. 
+
+Then for each of the shares that you are using, `Right click -> Properties -> Share Permissions`. Here you can add other groups for more accurate control over who gets what access to our shares but for our purpose we are just going to give everyone all the permissions. Repeat this for all shares/folders you are using to do DFS replication with. 
+
+![image](https://github.com/user-attachments/assets/c9e16923-2c94-4cd7-a956-2308193a87d2)
 
 
 
