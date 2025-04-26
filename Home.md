@@ -32,7 +32,7 @@
 |12|Use Ansible to install a yum package.|test|
 |13|Use Ansible to add a new Linux local user can be an SSH user or one with a password.|test|
 |14|Use Ansible to add a new Windows domain user.|test|   
-### Network Diagram
+# Network Diagram
 ## Milestone 1
 ![Enterprise Network Diagram Leo C  Triple LLL (2)](https://github.com/user-attachments/assets/a55e6ce0-872d-4d89-aed0-2c9220a49f1f)
 
