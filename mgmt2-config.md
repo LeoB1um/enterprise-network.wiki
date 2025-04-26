@@ -121,7 +121,7 @@ install_package.yml
 
 Then run this command in the ansible directory
 ```
-ansible-playbook roles/install_package.yml -i localhost --conection=local
+ansible-playbook roles/install_package.yml -i localhost --connection=local
 ```
 You can then test if htop was installed by running the command
 ```
