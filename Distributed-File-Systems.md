@@ -137,5 +137,15 @@ Once the GPO is linked, right click and select `Edit`.
 
 
 
+Press Windows + R, type services.msc, press Enter.
+Make sure these are running and set to Automatic:
+-    Function Discovery Resource Publication
+-    SSDP Discovery
+-    UPnP Device Host
+-    DNS Client
+
+
+![image](https://github.com/user-attachments/assets/20f9ee10-2ddf-4682-815a-4e7aac09c420)
+
 
 
