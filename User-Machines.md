@@ -54,7 +54,8 @@ Once there click the `Change` button
 
 Then Add your domain and continue through the following windows prompts.
 
-![{F771030F-9699-401E-9985-85957FB966B0}](https://github.com/user-attachments/assets/fa28ced5-5df5-4bec-8c20-14d6a4727de1)
+
+![{7BAF1911-6F8B-4031-8E22-F351839F99A5}](https://github.com/user-attachments/assets/a872876e-3b62-4652-b795-f3703ca2ba0a)
 
 Do this for w1 and w2.
  
