@@ -34,4 +34,6 @@
 |14|Use Ansible to add a new Windows domain user.|test|   
 ## Network Diagram
 ![Enterprise Network Diagram Leo C  Triple LLL (2)](https://github.com/user-attachments/assets/a55e6ce0-872d-4d89-aed0-2c9220a49f1f)
-![Network diagram sys265 final](https://github.com/user-attachments/assets/275fd592-8c85-45e2-8aa5-c4b62f262ab4)
+
+![Network diagram sys265 final(1)](https://github.com/user-attachments/assets/3c98c271-caa9-4d5c-b7d7-83b666799a18)
+
