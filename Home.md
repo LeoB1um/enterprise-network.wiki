@@ -25,19 +25,16 @@
 |5|MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all windows systems to the domain and at least one of your Linux systems.|[test](https://github.com/user-attachments/assets/39726490-2590-49db-b4f9-d84fe7e37e38)|
 |6|Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).|[test](https://github.com/user-attachments/assets/e6502d5a-4913-436e-b3a3-9e5356d8cb88)|
 |7|Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)|[test](https://github.com/user-attachments/assets/64a2f09b-8fa2-47b2-b4dc-f127160eb7c2)|
-|8|Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.|test|
+|8|Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.|[test](https://drive.google.com/file/d/1dN_lwBuf5i6iav08_EWy673LcqxxSGHF/view?usp=sharing)|
+|9|Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.|[test](https://drive.google.com/file/d/1a5zN2xQYw_K4Xqg7LoWm2ZykOqW_BhTp/view?usp=sharing)|
+|10|Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.|[test](https://drive.google.com/file/d/1agxiA65DI5b4swo03AjUwVXtIT_9zHUU/view?usp=sharing)|
+|11|Use Ansible to install an apt-package.|[test](https://github.com/user-attachments/assets/2864c67c-98cf-427c-b132-144c83dd9a33)|
+|12|Use Ansible to install a yum package.|[test](https://github.com/user-attachments/assets/1c1ce42a-b0c1-4257-8e88-6cb2fb85521e)|
+|13|Use Ansible to add a new Linux local user can be an SSH user or one with a password.|[test](https://github.com/user-attachments/assets/76422001-2c02-44dc-99d9-8512207ae4aa)|
+|14|Use Ansible to add a new Windows domain user.|[test](https://github.com/user-attachments/assets/e940113b-c90a-4e04-8eb3-4d3f3c71232b)|   
 
-|9|Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.|test|
 
-|10|Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.|test|
 
-|11|Use Ansible to install an apt-package.|test|
-
-|12|Use Ansible to install a yum package.|test|
-
-|13|Use Ansible to add a new Linux local user can be an SSH user or one with a password.|test|
-
-|14|Use Ansible to add a new Windows domain user.|test|   
 
 # Network Diagram
 ## Milestone 1
